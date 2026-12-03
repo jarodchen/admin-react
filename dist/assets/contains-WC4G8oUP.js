@@ -1,0 +1,1 @@
+import{t as e}from"./getActiveElement-DreILhHN.js";import{n as t}from"./setRef-CdDW_Dba.js";var n=e;function r(e){return t(e).defaultView||window}function i(e,t){if(!e||!t)return!1;if(e.contains(t))return!0;let n=t.getRootNode?.();if(n&&n instanceof ShadowRoot){let n=t;for(;n;){if(e===n)return!0;n=n.parentNode??n.host??null}}return!1}var a=i;export{n as i,i as n,r,a as t};

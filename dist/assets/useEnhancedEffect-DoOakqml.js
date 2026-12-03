@@ -1,0 +1,1 @@
+import{u as e}from"./useReducedMotion-DZChytp9.js";var t=e;export{t};

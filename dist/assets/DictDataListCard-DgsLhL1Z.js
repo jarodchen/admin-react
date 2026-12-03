@@ -1,0 +1,1 @@
+import{t as e}from"./DictDataListCard-DSCR0NhQ.js";export{e as default};

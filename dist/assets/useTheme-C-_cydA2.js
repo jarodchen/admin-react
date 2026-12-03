@@ -1,0 +1,1 @@
+import"./rolldown-runtime-C0FnF6B9.js";import{n as e}from"./jsx-runtime-B2aZqt4F.js";import{E as t,l as n}from"./createSimplePaletteValueFilter-C33hEXfr.js";e();function r(){let e=t(n);return e.$$material||e}export{r as t};
