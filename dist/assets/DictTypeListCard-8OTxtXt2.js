@@ -1,0 +1,1 @@
+import{t as e}from"./DictTypeListCard-DzIYzmAX.js";export{e as default};

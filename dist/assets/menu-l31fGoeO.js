@@ -1,0 +1,1 @@
+import{i as e}from"./menu-C9fpSllC.js";export{e as fetchMenuTree};

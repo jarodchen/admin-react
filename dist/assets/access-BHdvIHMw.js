@@ -1,1 +1,0 @@
-import{c as e}from"./index-BUn6Hbfc.js";function t({perm:t,children:n}){let r=e(),i=Array.isArray(t)?t:[t];return r.can(i)?n:null}export{t};

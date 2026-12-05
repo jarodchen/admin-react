@@ -1,0 +1,1 @@
+import{t as e}from"./MessageDetailDialog-DVceY7Ey.js";export{e as default};
