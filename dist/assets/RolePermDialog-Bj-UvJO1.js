@@ -1,0 +1,1 @@
+export{t as default}from"./RolePermDialog-DDIE3HoB.js";

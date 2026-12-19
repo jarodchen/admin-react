@@ -1,1 +1,0 @@
-import{C as e,w as t}from"./createSimplePaletteValueFilter-C33hEXfr.js";function n(e){return t(`MuiListItemIcon`,e)}var r=e(`MuiListItemIcon`,[`root`,`alignItemsFlexStart`]);export{r as n,n as t};

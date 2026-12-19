@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-B2aZqt4F.js";import{t}from"./createSvgIcon-C2tBsRFE.js";var n=e(),r=t((0,n.jsx)(`path`,{d:`M7.41 15.41 12 10.83l4.59 4.58L18 14l-6-6-6 6z`}),`KeyboardArrowUp`);export{r as t};

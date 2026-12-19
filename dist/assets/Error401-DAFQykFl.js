@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-B2aZqt4F.js";import{t}from"./error-display-BGP1og7t.js";var n=e();function r(){return(0,n.jsx)(t,{heading:`401`,titleCode:`errors.page.unauthorized.title`,messageCode:`errors.page.unauthorized.message`,level:`warning`,fullPage:!0})}export{r as default};

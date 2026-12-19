@@ -1,0 +1,1 @@
+export{t as default}from"./I18nDetailDialog-MP0cFg8g.js";

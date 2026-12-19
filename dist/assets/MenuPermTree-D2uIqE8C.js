@@ -1,0 +1,1 @@
+export{t as default}from"./MenuPermTree-Ds2260gw.js";
