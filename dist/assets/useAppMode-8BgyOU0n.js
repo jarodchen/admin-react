@@ -1,0 +1,1 @@
+import{n as e}from"./ThemeProviderWithVars-l1RzaxC5.js";import{t}from"./useTheme-Nz5LPHbP.js";function n(){let{mode:n}=e(),r=t();return n===`dark`||n===`light`?n:r.palette.mode===`dark`?`dark`:`light`}export{n as t};

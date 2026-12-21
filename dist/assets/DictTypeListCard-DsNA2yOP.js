@@ -1,0 +1,1 @@
+export{t as default}from"./DictTypeListCard-B0eIp60z.js";

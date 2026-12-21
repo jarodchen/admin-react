@@ -1,0 +1,1 @@
+export{t as default}from"./PortalFooter-DLdnXa2F.js";

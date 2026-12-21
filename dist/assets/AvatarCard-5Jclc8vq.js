@@ -1,0 +1,1 @@
+export{t as default}from"./AvatarCard-BRKTB3w4.js";

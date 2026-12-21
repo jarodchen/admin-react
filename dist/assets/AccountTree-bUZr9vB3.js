@@ -1,0 +1,1 @@
+import{t as e}from"./createSvgIcon-BOjlwWbH.js";import{t}from"./jsx-runtime-2KGuuB0J.js";var n=t(),r=e((0,n.jsx)(`path`,{d:`M22 11V3h-7v3H9V3H2v8h7V8h2v10h4v3h7v-8h-7v3h-2V8h2v3z`}),`AccountTree`);export{r as t};

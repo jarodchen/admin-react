@@ -1,0 +1,1 @@
+import{m as e,p as t}from"./identifier-MTNFOGzm.js";function n(t){return e(`MuiListItemIcon`,t)}var r=t(`MuiListItemIcon`,[`root`,`alignItemsFlexStart`]);export{r as n,n as t};
