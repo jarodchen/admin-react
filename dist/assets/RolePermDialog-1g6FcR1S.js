@@ -1,0 +1,1 @@
+export{t as default}from"./RolePermDialog-1hCTIQBO.js";

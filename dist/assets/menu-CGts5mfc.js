@@ -1,1 +1,0 @@
-export{i as fetchMenuTree}from"./menu-CvBKeiIl.js";

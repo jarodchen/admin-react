@@ -1,1 +1,0 @@
-export{t as PropertyPanel}from"./PropertyPanel-DDZ8r5qr.js";

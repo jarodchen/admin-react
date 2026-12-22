@@ -1,0 +1,1 @@
+import{t as e}from"./useTranslation-C5zj7kHM.js";import{n as t,t as n}from"./i18n-EX4O5jqg.js";function r(){let{t:r}=e(n,{i18n:t,useSuspense:!1});return e=>e===``?e:t.exists(e)?String(r(e)):e}export{r as t};

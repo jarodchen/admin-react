@@ -1,1 +1,0 @@
-export{t as default}from"./I18nDetailDialog-DJWGHTY0.js";

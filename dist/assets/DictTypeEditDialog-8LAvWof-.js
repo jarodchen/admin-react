@@ -1,0 +1,1 @@
+export{t as default}from"./DictTypeEditDialog-CfQ2q63C.js";

@@ -1,1 +1,0 @@
-export{t as default}from"./DictTypeEditDialog-CkyDeIty.js";
