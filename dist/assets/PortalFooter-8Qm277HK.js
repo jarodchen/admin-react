@@ -1,0 +1,1 @@
+export{t as default}from"./PortalFooter-OGi74TYz.js";

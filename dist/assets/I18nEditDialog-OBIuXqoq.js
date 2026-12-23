@@ -1,0 +1,1 @@
+export{t as default}from"./I18nEditDialog-B_Dva1Dy.js";

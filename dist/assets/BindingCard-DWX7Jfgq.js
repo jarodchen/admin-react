@@ -1,1 +1,0 @@
-export{t as default}from"./BindingCard-DTUwGM7L.js";

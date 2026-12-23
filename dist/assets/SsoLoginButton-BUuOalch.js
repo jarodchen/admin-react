@@ -1,1 +1,0 @@
-export{t as default}from"./SsoLoginButton-DNC_hN_Y.js";

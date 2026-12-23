@@ -1,0 +1,1 @@
+export{t as default}from"./MessageSendDialog-CrJz_Mor.js";

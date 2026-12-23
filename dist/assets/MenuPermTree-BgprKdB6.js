@@ -1,1 +1,0 @@
-export{t as default}from"./MenuPermTree-DLj6qdrm.js";

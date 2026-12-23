@@ -1,1 +1,0 @@
-export{t as default}from"./MessageSendDialog-BX_VCTua.js";
