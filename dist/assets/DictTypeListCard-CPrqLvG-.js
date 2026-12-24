@@ -1,0 +1,1 @@
+export{t as default}from"./DictTypeListCard-D8UNHYXi.js";

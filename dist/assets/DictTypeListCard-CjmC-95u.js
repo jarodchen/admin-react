@@ -1,1 +1,0 @@
-export{t as default}from"./DictTypeListCard-BZ625boT.js";
