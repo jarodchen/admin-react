@@ -1,0 +1,1 @@
+export{t as default}from"./TwoFactorForm-Bu2XMtwJ.js";

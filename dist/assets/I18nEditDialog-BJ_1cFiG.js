@@ -1,0 +1,1 @@
+export{t as default}from"./I18nEditDialog-f22yey-T.js";

@@ -1,0 +1,1 @@
+export{t as default}from"./PortalFooter-BX1GerEu.js";

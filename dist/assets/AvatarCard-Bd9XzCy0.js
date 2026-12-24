@@ -1,1 +1,0 @@
-export{t as default}from"./AvatarCard-DWpVOqD3.js";

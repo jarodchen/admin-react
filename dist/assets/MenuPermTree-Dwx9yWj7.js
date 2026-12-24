@@ -1,1 +1,0 @@
-export{t as default}from"./MenuPermTree-Cl5UVvN_.js";

@@ -1,1 +1,0 @@
-export{t as default}from"./RankingTable-CW7xnj00.js";

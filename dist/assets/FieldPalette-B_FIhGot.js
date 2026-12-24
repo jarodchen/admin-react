@@ -1,1 +1,0 @@
-export{t as FieldPalette}from"./FieldPalette-CaHQhagM.js";

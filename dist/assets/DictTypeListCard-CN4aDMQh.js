@@ -1,1 +1,0 @@
-export{t as default}from"./DictTypeListCard-1_i63fju.js";
