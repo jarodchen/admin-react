@@ -1,0 +1,1 @@
+import{t as e}from"./useTranslation-CoHuFC1l.js";import{n as t,t as n}from"./i18n-iUa4_SVD.js";import{n as r}from"./text-CDHS7rdB.js";function i(){return e(n,{i18n:t,useSuspense:!1}),r}export{i as t};

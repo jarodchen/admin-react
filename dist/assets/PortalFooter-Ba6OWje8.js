@@ -1,0 +1,1 @@
+export{t as default}from"./PortalFooter-p81_0wsx.js";

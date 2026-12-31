@@ -1,0 +1,1 @@
+export{t as default}from"./game2048-COHmnQNU.js";

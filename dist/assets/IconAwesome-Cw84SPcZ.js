@@ -1,0 +1,1 @@
+import{t as e}from"./IconGallery-vXYnOsBY.js";import{t}from"./jsx-runtime-DGfbLYKy.js";var n=t();function r(){return(0,n.jsx)(e,{family:`awesome`})}export{r as default};

@@ -1,0 +1,1 @@
+export{t as default}from"./terminal-BhGlRv1P.js";

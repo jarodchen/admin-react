@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DGfbLYKy.js";var t=e();function n({children:e}){return(0,t.jsx)(`div`,{className:`webos-layout-host`,style:{display:`block`,width:`100%`,height:`100vh`,overflow:`hidden`},children:e})}export{n as default};

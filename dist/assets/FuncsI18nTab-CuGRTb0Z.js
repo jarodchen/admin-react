@@ -1,0 +1,1 @@
+export{t as default}from"./FuncsI18nTab-DXqKtxFN.js";

@@ -1,0 +1,1 @@
+export{t as default}from"./FuncsSearchTab-DJm4BVS5.js";

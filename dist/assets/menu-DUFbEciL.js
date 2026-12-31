@@ -1,0 +1,1 @@
+export{i as fetchMenuTree}from"./menu-CEqv4JCQ.js";

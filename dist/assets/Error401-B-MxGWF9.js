@@ -1,0 +1,1 @@
+import{t as e}from"./error-display-DURA7Jtg.js";import{t}from"./jsx-runtime-DGfbLYKy.js";var n=t();function r(){return(0,n.jsx)(e,{heading:`401`,titleCode:`errors.page.unauthorized.title`,messageCode:`errors.page.unauthorized.message`,level:`warning`,fullPage:!0})}export{r as default};

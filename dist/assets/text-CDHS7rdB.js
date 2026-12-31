@@ -1,0 +1,1 @@
+import{n as e}from"./i18n-iUa4_SVD.js";function t(t,n){return e.t(t,n??{})}function n(t){if(t===``||!e.exists(t))return t;let n=e.t(t,{returnObjects:!0});return typeof n==`string`?n:t}export{n,t};

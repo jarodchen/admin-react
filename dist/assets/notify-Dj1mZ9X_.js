@@ -1,0 +1,1 @@
+import"./useNotify-ByuSPUWO.js";import{a as e}from"./errors-BNjGjOZa.js";function t(t){return e(t)&&t.notified}export{t};

@@ -1,0 +1,1 @@
+import{t as e}from"./createSvgIcon-DL88hqNf.js";import{t}from"./jsx-runtime-DGfbLYKy.js";var n=t(),r=e((0,n.jsx)(`path`,{d:`M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z`}),`Done`);export{r as t};

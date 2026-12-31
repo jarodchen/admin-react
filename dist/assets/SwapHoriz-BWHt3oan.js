@@ -1,0 +1,1 @@
+import{t as e}from"./createSvgIcon-DL88hqNf.js";import{t}from"./jsx-runtime-DGfbLYKy.js";var n=t(),r=e((0,n.jsx)(`path`,{d:`M6.99 11 3 15l3.99 4v-3H14v-2H6.99zM21 9l-3.99-4v3H10v2h7.01v3z`}),`SwapHoriz`);export{r as t};

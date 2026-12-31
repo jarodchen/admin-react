@@ -1,0 +1,1 @@
+export{t as default}from"./MenuPermTree-BFW5S_ub.js";

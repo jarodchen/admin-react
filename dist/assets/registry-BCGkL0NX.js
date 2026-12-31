@@ -1,0 +1,1 @@
+export{t as WALLPAPERS,n as WEBOS_APPS}from"./registry-B48vq8Yo.js";

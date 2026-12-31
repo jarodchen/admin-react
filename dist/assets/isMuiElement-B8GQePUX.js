@@ -1,1 +1,0 @@
-import{o as e}from"./rolldown-runtime-DUjHZjTj.js";import{n as t}from"./jsx-runtime-2KGuuB0J.js";var n=e(t(),1);function r(e,t){return n.isValidElement(e)&&t.indexOf(e.type.muiName??e.type?._payload?.value?.muiName)!==-1}export{r as t};

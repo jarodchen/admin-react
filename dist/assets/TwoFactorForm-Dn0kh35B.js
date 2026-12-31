@@ -1,0 +1,1 @@
+export{t as default}from"./TwoFactorForm-Ux4ny3KH.js";

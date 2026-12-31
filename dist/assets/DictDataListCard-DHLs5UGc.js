@@ -1,1 +1,0 @@
-export{t as default}from"./DictDataListCard-BhjVrp5c.js";

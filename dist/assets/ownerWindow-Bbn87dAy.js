@@ -1,1 +1,0 @@
-import{r as e}from"./contains-WC4G8oUP.js";import{n as t}from"./setRef-CdDW_Dba.js";function n(e,t=166){let n;function r(...r){clearTimeout(n),n=setTimeout(()=>{e.apply(this,r)},t)}return r.clear=()=>{clearTimeout(n)},r}var r=n,i=t,a=e;export{n as i,i as n,r,a as t};

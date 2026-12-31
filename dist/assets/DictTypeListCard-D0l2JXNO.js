@@ -1,0 +1,1 @@
+export{t as default}from"./DictTypeListCard-DeTxpp_Y.js";

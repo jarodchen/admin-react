@@ -1,1 +1,0 @@
-export{t as FieldPalette}from"./FieldPalette-BqO62Lu1.js";
